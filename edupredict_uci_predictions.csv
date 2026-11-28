@@ -1,0 +1,2 @@
+﻿school,sex,age,address,famsize,Pstatus,Medu,Fedu,Mjob,Fjob,reason,guardian,traveltime,studytime,failures,schoolsup,famsup,paid,activities,nursery,higher,internet,romantic,famrel,freetime,goout,Dalc,Walc,health,absences,Predicted Grade,Predicted Risk,Risk Probability,Created At
+GP,F,18,U,GT3,T,3,2,services,other,course,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,3,1,1,5,2,12.054222514005598,0,31.491877976572287,2026-11-28 22:27:48

@@ -1,0 +1,16 @@
+{
+    "model": "Random Forest Regressor",
+    "best_parameters": {
+        "model__n_estimators": 80,
+        "model__min_samples_split": 2,
+        "model__min_samples_leaf": 1,
+        "model__max_features": 0.8,
+        "model__max_depth": 20
+    },
+    "best_cv_rmse": 482.54263774504034,
+    "test_mae": 270.99889557583646,
+    "test_rmse": 472.63255330692505,
+    "test_r2": 0.9423002343489083,
+    "search_iterations": 6,
+    "cross_validation": "3-fold TimeSeriesSplit"
+}

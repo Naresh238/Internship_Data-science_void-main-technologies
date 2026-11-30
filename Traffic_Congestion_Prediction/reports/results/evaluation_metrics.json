@@ -1,0 +1,9 @@
+{
+    "model": "Optimized Random Forest Regressor",
+    "test_records": 9638,
+    "MAE": 270.99889557583646,
+    "RMSE": 472.63255330692505,
+    "R2": 0.9423002343489083,
+    "mean_residual": -52.37415066215347,
+    "maximum_absolute_error": 4340.182272152177
+}

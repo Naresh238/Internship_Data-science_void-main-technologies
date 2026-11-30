@@ -1,0 +1,27 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+.env
+*.log
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+
+# Secrets and logs
+.env
+*.log
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

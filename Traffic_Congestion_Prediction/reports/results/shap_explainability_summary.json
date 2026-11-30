@@ -1,0 +1,48 @@
+{
+    "model": "Optimized Random Forest Regressor",
+    "shap_version": "0.54.1",
+    "sample_size": 200,
+    "transformed_feature_count": 41,
+    "top_10_features": [
+        {
+            "feature": "numerical__hour_cos",
+            "mean_absolute_shap": 1288.8727961801712
+        },
+        {
+            "feature": "numerical__hour",
+            "mean_absolute_shap": 475.2310305372128
+        },
+        {
+            "feature": "numerical__hour_sin",
+            "mean_absolute_shap": 211.26195830339748
+        },
+        {
+            "feature": "numerical__is_weekend",
+            "mean_absolute_shap": 124.36394711698912
+        },
+        {
+            "feature": "numerical__day_of_week",
+            "mean_absolute_shap": 117.94887418950131
+        },
+        {
+            "feature": "numerical__day_sin",
+            "mean_absolute_shap": 114.09537378266857
+        },
+        {
+            "feature": "numerical__day_cos",
+            "mean_absolute_shap": 65.96576290573493
+        },
+        {
+            "feature": "numerical__day_of_year",
+            "mean_absolute_shap": 62.08985361552192
+        },
+        {
+            "feature": "numerical__temp",
+            "mean_absolute_shap": 44.997881911000334
+        },
+        {
+            "feature": "numerical__year",
+            "mean_absolute_shap": 34.356038344084396
+        }
+    ]
+}

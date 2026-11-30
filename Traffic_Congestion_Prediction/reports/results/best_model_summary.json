@@ -1,0 +1,7 @@
+{
+    "best_model": "Random Forest",
+    "best_test_rmse": 481.88472089442257,
+    "training_records": 38549,
+    "testing_records": 9638,
+    "cross_validation": "5-fold TimeSeriesSplit"
+}

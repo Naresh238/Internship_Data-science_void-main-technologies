@@ -36,3 +36,15 @@ Supervised classification accuracy, precision, recall, F1-score and ROC-AUC are 
 6. MONITORING AND RETRAINING
 Monitor job listing freshness, missing values, category distribution, vocabulary coverage and user feedback.
 Refresh the dataset and rebuild the TF-IDF vectorizer and job matrix when listings become outdated or new job skills and categories appear.
+
+7. FINAL AUTOMATED TESTING
+Pytest automated tests: 15 passed
+Failed tests: 0
+
+Additional boundary tests:
+- Extremely long query: Passed
+- top_k larger than dataset: Passed
+- Punctuation-only query: Passed
+
+Note: Monitoring and automatic retraining are documented as a
+proposed plan. They are not implemented in production.

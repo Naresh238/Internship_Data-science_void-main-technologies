@@ -5,3 +5,6 @@ Long query,Passed,5
 Special characters,Passed,5
 Large top_k,Passed,12217
 Unseen vocabulary,No vocabulary match,0
+Extremely long query,Passed,5
+top_k larger than dataset,Passed,Up to 12217
+Punctuation-only query,Passed,0

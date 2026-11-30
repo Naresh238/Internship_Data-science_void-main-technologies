@@ -1,4 +1,4 @@
-﻿# Model Testing and Evaluation Documentation
+# Model Testing and Evaluation Documentation
 
 ## 1. Project Overview
 
@@ -64,7 +64,7 @@ The following scenarios were tested:
 
 Automated testing was also performed using pytest.
 
-Result: 12 tests passed.
+Result: 15 automated tests passed using pytest.
 
 ## 6. Error Analysis
 
@@ -141,10 +141,25 @@ small manually defined proxy evaluation set.
 
 ## 11. Conclusion
 
-The system passed 12 automated tests and six robustness scenarios.
+The system passed 15 automated tests and nine documented robustness scenarios.
 The evaluation generated recommendation quality, similarity,
 dataset distribution and testing reports.
 
 Further validation with human relevance judgments, updated job
 listings and a more geographically balanced dataset is recommended.
+
+
+## 12. Additional Boundary Testing
+
+Three additional boundary and unusual-input tests were performed.
+
+| Test | Expected behavior | Observed result |
+|---|---|---|
+| Extremely long query (1,000 repeated words) | Process without crashing and return at most five results | Passed |
+| top_k larger than dataset (20,000) | Return no more than the available job records | Passed |
+| Punctuation-only query | Return an empty result without crashing | Passed |
+
+All three additional tests passed.
+
+Final automated test result: 15 passed, 0 failed.
 

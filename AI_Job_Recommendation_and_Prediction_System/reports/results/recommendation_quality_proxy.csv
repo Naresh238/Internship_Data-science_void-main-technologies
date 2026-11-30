@@ -1,0 +1,6 @@
+Query,Top_K,Relevant_Recommendations,Precision_at_K,Hit_Rate_at_K,Average_Similarity
+Python SQL Data Analyst,5,5,1.0,1,0.4785
+Machine Learning Engineer Python,5,3,0.6,1,0.4192
+Data Engineer SQL ETL,5,2,0.4,1,0.3728
+Software Engineer Python,5,5,1.0,1,0.4281
+Senior Data Scientist Machine Learning,5,3,0.6,1,0.4686

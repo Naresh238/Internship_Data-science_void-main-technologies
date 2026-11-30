@@ -1,0 +1,7 @@
+Test Case,Status,Results Returned
+Normal query,Passed,5
+Single-word query,Passed,5
+Long query,Passed,5
+Special characters,Passed,5
+Large top_k,Passed,12217
+Unseen vocabulary,No vocabulary match,0

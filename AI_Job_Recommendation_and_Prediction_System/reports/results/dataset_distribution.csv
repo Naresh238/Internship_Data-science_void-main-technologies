@@ -1,0 +1,10 @@
+Feature,Category,Count,Percentage
+job_level,Mid senior,10919,89.38
+job_level,Associate,1298,10.62
+job_type,Onsite,12188,99.76
+job_type,Remote,18,0.15
+job_type,Hybrid,11,0.09
+search_country,United States,10291,84.24
+search_country,United Kingdom,995,8.14
+search_country,Canada,630,5.16
+search_country,Australia,301,2.46

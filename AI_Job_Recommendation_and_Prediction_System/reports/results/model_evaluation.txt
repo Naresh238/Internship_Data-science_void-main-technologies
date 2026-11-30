@@ -1,0 +1,38 @@
+AI-BASED JOB RECOMMENDATION SYSTEM
+MODEL EVALUATION REPORT
+============================================================
+
+1. DATA QUALITY
+Total Records: 12217
+Total Columns: 9
+Missing Values: 0
+Duplicate Records: 0
+Job Links Available: True
+Job Features Available: True
+
+2. RECOMMENDATION QUALITY PROXY EVALUATION
+Evaluation uses manually defined job-title keyword rules.
+These are proxy labels, not real user relevance judgments.
+Average Precision@5: 0.720
+Average Hit Rate@5: 1.000
+
+3. ROBUSTNESS TESTING
+         Test Case              Status  Results Returned
+      Normal query              Passed                 5
+ Single-word query              Passed                 5
+        Long query              Passed                 5
+Special characters              Passed                 5
+       Large top_k              Passed             12217
+ Unseen vocabulary No vocabulary match                 0
+
+4. DATASET IMBALANCE
+Job categories have unequal representation. This may reduce recommendation coverage for rare categories.
+
+5. MODEL LIMITATIONS
+The system uses TF-IDF and cosine similarity for content-based recommendation. It does not predict hiring success.
+No ground-truth user relevance labels or hiring outcome labels are available in the dataset.
+Supervised classification accuracy, precision, recall, F1-score and ROC-AUC are therefore not applicable.
+
+6. MONITORING AND RETRAINING
+Monitor job listing freshness, missing values, category distribution, vocabulary coverage and user feedback.
+Refresh the dataset and rebuild the TF-IDF vectorizer and job matrix when listings become outdated or new job skills and categories appear.

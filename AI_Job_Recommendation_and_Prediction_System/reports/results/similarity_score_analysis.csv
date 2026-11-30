@@ -1,0 +1,7 @@
+Query,Maximum Similarity,Average Similarity,Minimum Similarity,Zero Similarity Count,No Vocabulary Match
+Python developer,0.5275,0.0038,0.0,11783,False
+Machine Learning Engineer,0.5688,0.0296,0.0,8256,False
+SQL Data Analyst,0.6153,0.0246,0.0,2447,False
+Data Scientist,0.5173,0.0337,0.0,2340,False
+Cybersecurity Specialist,0.3478,0.0036,0.0,11773,False
+CompletelyUnrelatedSkillXYZ,0.0,0.0,0.0,12217,True
